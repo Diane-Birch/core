@@ -1,0 +1,9 @@
+{
+  "gamma": 0.2658776342868805,
+  "omega": 0.0876237079501152,
+  "radius": 120.0,
+  "threshold": 0.5,
+  "epochs": 600,
+  "message_mode": "graph",
+  "beta_mode": "node"
+}
